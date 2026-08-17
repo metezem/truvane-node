@@ -4,9 +4,19 @@ Official Node.js SDK for the [Truvane Image](https://truvane.ai) forensics API â
 
 ## Install
 
+Not yet published to npm â€” install from source until it is:
+
 ```
-npm install truvane
+git clone https://github.com/metezem/truvane-node.git
+cd truvane-node
+npm install
+npm run build
+npm link
+# then, in your project:
+npm link truvane
 ```
+
+Once published, this will become `npm install truvane`.
 
 ## Usage
 
